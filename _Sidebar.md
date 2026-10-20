@@ -30,7 +30,7 @@
 **Survival**
 - [Life Support](Life-Support)
 - [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank)
-- [Oxygen Sealer](Oxygen-Sealer)
+- [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer-and-Pressurised-Rooms)
 
 **Reference**
 - [Items and Blocks](Items-and-Blocks)
