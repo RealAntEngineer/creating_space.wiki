@@ -1,5 +1,3 @@
-# Commands
-
 Creating Space adds one command, `/creatingspace`. Every sub-command needs **operator permission level 2** (the same level as `/give`). `addAllDesigns` and `clearAllDesigns` act on the player who runs them, so they cannot be run from the server console.
 
 | Command | What it does |
