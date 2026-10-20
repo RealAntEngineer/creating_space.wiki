@@ -1,5 +1,3 @@
-# Items and Blocks
-
 A catalogue of what the mod adds. Items also appear in three creative-mode tabs: **Machine Tab**, **Component Tab** and **Minerals Tab**. Recipes can be looked up in JEI or Create's recipe viewer.
 
 ## Machines and rocket parts
