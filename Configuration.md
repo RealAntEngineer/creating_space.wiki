@@ -1,5 +1,3 @@
-# Configuration
-
 Creating Space registers three config files with NeoForge. The mod has no in-game config screen of its own: edit the `.toml` files (or use a config-editing mod), and restart to be sure the change is picked up.
 
 | File | Where | Applies to |
