@@ -1,4 +1,4 @@
-Creating Space is under active development. This page lists things in **version 1.7.23** that look unfinished or inconsistent, so you don't waste time hunting for them. If a later version fixes any of these, this page will be out of date; see [the folder README](README.md) for how to check.
+Creating Space is under active development. This page lists things in **version 1.7.23** that look unfinished or inconsistent, so you don't waste time hunting for them. If a later version fixes any of these, this page will be out of date; see [the folder README](README) for how to check.
 
 ## Content that exists but cannot be obtained or used yet
 
@@ -14,14 +14,14 @@ Creating Space is under active development. This page lists things in **version 
 ## Rough edges
 
 - **Material names on the Engineer Table** may show as raw keys (`creatingspace.material.copper`) because the language file has no entries for them. The order is Andesite, Iron, Copper, Brass, Reinforced Copper, Copronickel, Monel, Inconel, Hastelloy.
-- **The nozzle block of a designed Rocket Engine weighs 1 000 kg** by default, because the mass table lists it under a different name (`super_engine_structure`) from the block's real id (`engine_structure`). Every designed engine therefore weighs its listed mass **plus a tonne**. See [Building a Rocket](Building-a-Rocket.md#mass-what-your-rocket-weighs). You can fix this with a datapack that edits `blocks_mass.json`.
+- **The nozzle block of a designed Rocket Engine weighs 1 000 kg** by default, because the mass table lists it under a different name (`super_engine_structure`) from the block's real id (`engine_structure`). Every designed engine therefore weighs its listed mass **plus a tonne**. See [Building a Rocket](Building-a-Rocket#mass-what-your-rocket-weighs). You can fix this with a datapack that edits `blocks_mass.json`.
 - **Two mass-table entries use legacy tags** (`#forge:stone`, `#forge:ores`) that may not match anything in NeoForge 1.21.
 - **A rocket that fails its pre-flight check may stay "in transit"** until you re-send the schedule. Open the rocket screen and close it again after you have fixed the cause.
-- **Sealed rooms and non-full blocks**: partial blocks (stairs especially) may not seal reliably; see [Oxygen Sealer](Oxygen-Sealer.md#how-the-room-is-worked-out).
+- **Sealed rooms and non-full blocks**: partial blocks (stairs especially) may not seal reliably; see [Oxygen Sealer](Oxygen-Sealer#how-the-room-is-worked-out).
 - **Leaf oxygen** is only registered for leaves that the room scan runs into at the edges of its boxes, so the number of oxygen-producing leaves is not simply the number of leaf blocks.
 - **Air liquefying** works only in the Overworld.
 - **The two mod advancements** ("Not enough… space down there" for reaching Earth orbit, and "Where is the cheese?" for reaching the Moon) are stored in a data folder called `advancements`. Minecraft 1.21 reads `advancement` (singular), so they may not be loading.
-- **Structure loot**: the Crashed Ship has no loot, and the Abandoned Outpost's loot table does not appear to be attached to a container. See [Structures and Loot](Structures-and-Loot.md).
+- **Structure loot**: the Crashed Ship has no loot, and the Abandoned Outpost's loot table does not appear to be attached to a container. See [Structures and Loot](Structures-and-Loot).
 - **Ponder scenes** exist only for the rocket (controls, engines, flight recorder). Machines such as the electrolyzer and Catalyst Carrier have no Ponder yet. Ponder text for the old Chemical Synthesizer (coal dust, 320 kg every 4 seconds) is obsolete.
 - **Few creatures.** Only skeletons spawn naturally (on the Moon). Mars and Venus have no native mobs.
 
