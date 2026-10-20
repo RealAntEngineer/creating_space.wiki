@@ -1,4 +1,4 @@
-A full suit is four pieces: **helmet, backtank (chest), leggings, boots**. The rules for what a suit does are on [Life Support](Life-Support.md). This page covers making, wearing and filling one.
+A full suit is four pieces: **helmet, backtank (chest), leggings, boots**. The rules for what a suit does are on [Life Support](Life-Support). This page covers making, wearing and filling one.
 
 There are two tiers:
 
@@ -46,7 +46,7 @@ A 5×3 mechanical-crafting recipe (use Create's Mechanical Crafter array):
 ## Wearing it
 
 - The **backtank is the chest piece**. The helmet, leggings and boots must be worn too, or the backtank does nothing.
-- A small gauge on your HUD shows the remaining oxygen. You can move it to any corner and change its colour in the [client config](Configuration.md#client-config).
+- A small gauge on your HUD shows the remaining oxygen. You can move it to any corner and change its colour in the [client config](Configuration#client-config).
 - The helmet has the **Aqua Affinity** effect built in, and **breathes underwater**: when you are drowning and carry a backtank with oxygen, it burns 1 unit per second to keep you breathing, like Create's diving helmet.
 - The **Advanced** pieces are fire resistant, and a full Advanced kit (helmet, backtank with oxygen, leggings and boots) makes you **immune to fire**. It also lets you swim in lava (the same trick as Create's netherite diving gear).
 
@@ -61,10 +61,10 @@ You fill a backtank with **Liquid Oxygen**. Backtanks cannot be filled while wor
 
 A placed backtank stores up to its full capacity. The capacity comes from Create's own backtank settings: **900 units** by default, **+300 per level of Create's Capacity enchantment** (levels I to III), which can be put on the backtank item. Mending and Unbreaking cannot.
 
-Where do you get Liquid Oxygen? See [Fluids and Propellants](Fluids-and-Propellants.md#how-to-make-each-fluid).
+Where do you get Liquid Oxygen? See [Fluids and Propellants](Fluids-and-Propellants#how-to-make-each-fluid).
 
 ## Using it
 
 - In an airless place, a full suit consumes **1 unit per second**. A default backtank therefore lasts 15 minutes.
 - You get a title-screen warning at 10 % and when it hits empty.
-- Inside a [pressurised room](Oxygen-Sealer.md) the suit uses no oxygen, since you are already breathing.
+- Inside a [pressurised room](Oxygen-Sealer) the suit uses no oxygen, since you are already breathing.
