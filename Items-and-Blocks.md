@@ -4,20 +4,20 @@ A catalogue of what the mod adds. Items also appear in three creative-mode tabs:
 
 | Name | What it is | See |
 |---|---|---|
-| Rocket Engineer Table | Designs engines | [Rocket Engines](Rocket-Engines.md) |
-| Rocket Controls | Required control block of every rocket | [Building a Rocket](Building-a-Rocket.md) |
-| Rocket Engine | Designed engine (comes with a nozzle structure block) | [Rocket Engines](Rocket-Engines.md) |
-| Small Rocket Engine, Big Rocket Engine | Fixed-stat legacy engines, no recipe | [Rocket Engines](Rocket-Engines.md#legacy-fixed-engines) |
-| Rocket Casing | Decorative casing | [Machines](Machines.md#rocket-casing) |
-| Clamps | Immovable block | [Machines](Machines.md#clamps) |
-| Flight Recorder | Launch diagnostics | [Machines](Machines.md#flight-recorder) |
-| Air Liquefier | Liquid oxygen / CO₂ from air | [Machines](Machines.md#air-liquefier) |
-| Mechanical Electrolyzer | Water → hydrogen + oxygen | [Machines](Machines.md#mechanical-electrolyzer) |
-| Catalyst Carrier | Methane and monopropellant synthesis | [Machines](Machines.md#catalyst-carrier) |
-| Oxygen Sealer | Pressurises rooms | [Oxygen Sealer](Oxygen-Sealer.md) |
-| Cryogenic Tank | Portable 4 000 mB cold-fluid tank | [Machines](Machines.md#cryogenic-tank) |
-| Flow Meter | Pipe flow gauge | [Machines](Machines.md#flow-meter) |
-| Copper / Netherite Oxygen Backtank | Chest-slot oxygen tank; also placeable | [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank.md) |
+| Rocket Engineer Table | Designs engines | [Rocket Engines](Rocket-Engines) |
+| Rocket Controls | Required control block of every rocket | [Building a Rocket](Building-a-Rocket) |
+| Rocket Engine | Designed engine (comes with a nozzle structure block) | [Rocket Engines](Rocket-Engines) |
+| Small Rocket Engine, Big Rocket Engine | Fixed-stat legacy engines, no recipe | [Rocket Engines](Rocket-Engines#legacy-fixed-engines) |
+| Rocket Casing | Decorative casing | [Machines](Machines#rocket-casing) |
+| Clamps | Immovable block | [Machines](Machines#clamps) |
+| Flight Recorder | Launch diagnostics | [Machines](Machines#flight-recorder) |
+| Air Liquefier | Liquid oxygen / CO₂ from air | [Machines](Machines#air-liquefier) |
+| Mechanical Electrolyzer | Water → hydrogen + oxygen | [Machines](Machines#mechanical-electrolyzer) |
+| Catalyst Carrier | Methane and monopropellant synthesis | [Machines](Machines#catalyst-carrier) |
+| Oxygen Sealer | Pressurises rooms | [Oxygen Sealer](Oxygen-Sealer) |
+| Cryogenic Tank | Portable 4 000 mB cold-fluid tank | [Machines](Machines#cryogenic-tank) |
+| Flow Meter | Pipe flow gauge | [Machines](Machines#flow-meter) |
+| Copper / Netherite Oxygen Backtank | Chest-slot oxygen tank; also placeable | [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank) |
 
 Engine structure blocks (Engine Structure, Small Engine Structure, Big Engine Structure) are the nozzle halves that appear automatically when you place an engine. You do not craft them.
 
@@ -25,7 +25,7 @@ Engine structure blocks (Engine Structure, Small Engine Structure, Big Engine St
 
 | Name | Notes |
 |---|---|
-| Engine Blueprint | The design plan, from the Engineer Table; see [Blueprints and Designs](Blueprints-and-Designs.md) |
+| Engine Blueprint | The design plan, from the Engineer Table; see [Blueprints and Designs](Blueprints-and-Designs) |
 | Design Blueprint | Unlocks a power pack or exhaust pack design |
 | Power Pack, Exhaust Pack | Sub-assemblies of an engine |
 | Combustion Chamber, Bell Nozzle, Aerospike Plug | Parts of an exhaust pack |
@@ -34,19 +34,19 @@ Engine structure blocks (Engine Structure, Small Engine Structure, Big Engine St
 | "Incomplete …" items | Intermediate items used by Create's sequenced assembly; you will see them on belts while a part is being built |
 | Copper Coil | Ingredient of the Mechanical Electrolyzer |
 
-How these fit together: [Engine Crafting](Engine-Crafting.md).
+How these fit together: [Engine Crafting](Engine-Crafting).
 
 ## Chemistry
 
 | Name | Notes |
 |---|---|
-| Nickel Sulfate Catalyst | Durability 100; the catalyst for monopropellant; see [Machines](Machines.md#catalyst-carrier) |
+| Nickel Sulfate Catalyst | Durability 100; the catalyst for monopropellant; see [Machines](Machines#catalyst-carrier) |
 | Nickel Sulfate Shard | From Mars geodes |
 | Nickel Sulfate Block / Cluster / Buds / Budding Nickel Sulfate | Geode blocks |
 
 ## Spacesuit
 
-Basic and Advanced Spacesuit **Fabric, Helmet, Leggings, Boots**, and the two **Oxygen Backtanks**. See [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank.md).
+Basic and Advanced Spacesuit **Fabric, Helmet, Leggings, Boots**, and the two **Oxygen Backtanks**. See [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank).
 
 ## Metals
 
@@ -57,7 +57,7 @@ Basic and Advanced Spacesuit **Fabric, Helmet, Leggings, Boots**, and the two **
 | Cobalt | Moon Cobalt Ore, Raw Cobalt (and block), Crushed Cobalt Ore, Cobalt Ingot, Nugget, Sheet, Cobalt Block |
 | Alloys | Reinforced Copper, Copronickel, Monel, Inconel, Hastelloy: each an Ingot, Nugget, Sheet and Block |
 
-See [Resources and Materials](Resources-and-Materials.md).
+See [Resources and Materials](Resources-and-Materials).
 
 ## World blocks
 
@@ -72,4 +72,4 @@ Moon Stone, Moon Stone Brick, Polished Moon Stone, Moon Regolith, Moon Surface R
 
 ## Fluids
 
-Liquid Oxygen, Liquid Hydrogen, Liquid Methane, Liquid CO₂, Monopropellant. See [Fluids and Propellants](Fluids-and-Propellants.md).
+Liquid Oxygen, Liquid Hydrogen, Liquid Methane, Liquid CO₂, Monopropellant. See [Fluids and Propellants](Fluids-and-Propellants).
