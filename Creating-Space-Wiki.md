@@ -1,5 +1,3 @@
-# Creating Space Wiki
-
 **Creating Space** is an add-on for [Create](https://create.fandom.com/wiki/Create_Wiki) that lets you design your own rocket engines, build rockets as Create contraptions, and fly them to other worlds. The goal is a science-flavoured space-race: real rocket-equation maths under the hood, but everything is automatable and playable with Create-style machines.
 
 ## What you can do in the mod
