@@ -1,6 +1,4 @@
-# Engine Design Reference
-
-Everything on the [Rocket Engineer Table](Rocket-Engines.md), with the exact data and formulas the mod uses. If you only want to design an engine, the table's own readouts are enough; this page is for planning ahead and for people who like the maths.
+Everything on the [Rocket Engineer Table](Rocket-Engines), with the exact data and formulas the mod uses. If you only want to design an engine, the table's own readouts are enough; this page is for planning ahead and for people who like the maths.
 
 ## Power packs
 
@@ -9,13 +7,13 @@ A power pack decides how efficiently propellant is burned.
 | Power pack | Combustion efficiency | Propellants it supports | How you get it |
 |---|---|---|---|
 | **Open Cycle** | 0.70 | Metha/LOX | Unlocked from the start |
-| **Ox Rich Flow** (oxidiser-rich staged cycle) | 0.90 | Metha/LOX, LH2/LOX | Design blueprint, found on [the Moon](Structures-and-Loot.md) |
+| **Ox Rich Flow** (oxidiser-rich staged cycle) | 0.90 | Metha/LOX, LH2/LOX | Design blueprint, found on [the Moon](Structures-and-Loot) |
 | **Fuel Rich Flow** (fuel-rich staged cycle) | 0.90 | Metha/LOX, LH2/LOX | Design blueprint, found on the Moon |
 | **Full Flow** (full-flow staged cycle) | 0.98 | Metha/LOX, LH2/LOX | Design blueprint, found on the Moon |
-| **Catalyse Cycle** | 0.70 | Premixed methalox (monopropellant) | Design blueprint, found on [Mars](Structures-and-Loot.md) |
+| **Catalyse Cycle** | 0.70 | Premixed methalox (monopropellant) | Design blueprint, found on [Mars](Structures-and-Loot) |
 
 - Ox Rich and Fuel Rich currently have identical numbers. They differ in name only.
-- **The Catalyse Cycle has no assembly recipe** in the current mod data, so you can unlock the design but cannot yet manufacture a power pack for it. See [Known Issues](Known-Issues-and-Unfinished-Features.md).
+- **The Catalyse Cycle has no assembly recipe** in the current mod data, so you can unlock the design but cannot yet manufacture a power pack for it. See [Known Issues](Known-Issues-and-Unfinished-Features).
 - The data also contains a "number of pumps" field for each pack, but nothing in the code uses it. How many turbines a pack needs is set by its assembly recipe: the Open Cycle needs one, the three staged cycles need two.
 
 ## Exhaust packs (nozzles)
@@ -34,7 +32,7 @@ A power pack decides how efficiently propellant is burned.
 | Premixed methalox | single fluid | 600 s | 4 500 | 1.1 | 18 g/mol |
 | Metallic hydrogen | single fluid | 6 000 s | 18 280 | 1.3 | 2 g/mol (unusable, no pack allows it) |
 
-More about the fluids is on [Fluids and Propellants](Fluids-and-Propellants.md).
+More about the fluids is on [Fluids and Propellants](Fluids-and-Propellants).
 
 ## Materials
 
@@ -92,7 +90,7 @@ All of these run live in the Engineer Table screen. Symbols: *η* is the power p
 9. The blueprint stores *efficiency = ISP ÷ Isp_max*; the built engine's ISP is the whole number below `Isp_max × efficiency`, i.e. the ISP shown on the table (rounded down).
 
 > [!NOTE]
-> In flight, the rocket treats each engine as if its ISP were multiplied by the server config **ISPModifier** (default **1.5**). With defaults, an engine listed at 200 s behaves like a 300 s engine when working out fuel use and Δv. See [Rocket Science Reference](Rocket-Science-Reference.md).
+> In flight, the rocket treats each engine as if its ISP were multiplied by the server config **ISPModifier** (default **1.5**). With defaults, an engine listed at 200 s behaves like a 300 s engine when working out fuel use and Δv. See [Rocket Science Reference](Rocket-Science-Reference).
 
 ## ISP by expansion ratio
 
@@ -127,4 +125,4 @@ Notice the trade-off: a hotter, more efficient engine needs a stronger metal for
 
 ## Engine mass versus rocket weight
 
-Engine mass is added to your rocket's dry mass, and your thrust must exceed the weight of the whole loaded rocket. A heavy low-pressure engine and a light high-pressure engine each have their place; see [Rocket Science Reference](Rocket-Science-Reference.md) for the full flight maths.
+Engine mass is added to your rocket's dry mass, and your thrust must exceed the weight of the whole loaded rocket. A heavy low-pressure engine and a light high-pressure engine each have their place; see [Rocket Science Reference](Rocket-Science-Reference) for the full flight maths.
