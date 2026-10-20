@@ -1,5 +1,3 @@
-# Engine Crafting
-
 You have a valid design and an **Engine Blueprint** from the [Rocket Engineer Table](Rocket-Engines). This page shows how to turn it into a **Rocket Engine**.
 
 The blueprint is the *starting item of every assembly recipe*. It carries your design (material, nozzle, power pack) inside it, and each recipe only accepts a blueprint whose design matches. Every intermediate part is therefore built **from a blueprint of the same design**, and the finished parts carry the design forward, so the final engine knows what it is.
