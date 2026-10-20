@@ -1,5 +1,3 @@
-# Glossary
-
 **Aerospike**: a nozzle type with a much wider expansion-ratio range (2 to 500) than the bell nozzle (2 to 100). See [Engine Design Reference](Engine-Design-Reference#exhaust-packs-nozzles).
 
 **Arrival height**: the Y level at which rockets and players appear when they travel to a world.
