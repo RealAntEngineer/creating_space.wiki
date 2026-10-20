@@ -1,4 +1,4 @@
-There are three orbit worlds: **Earth Orbit**, **Moon Orbit** and **Mars Orbit**. They are the cheap hubs of the travel network (see the [Δv map](Planets-and-Travel.md#delta-v-map)), and they are where you build space stations.
+There are three orbit worlds: **Earth Orbit**, **Moon Orbit** and **Mars Orbit**. They are the cheap hubs of the travel network (see the [Δv map](Planets-and-Travel#delta-v-map)), and they are where you build space stations.
 
 | | Earth Orbit | Moon Orbit | Mars Orbit |
 |---|---|---|---|
@@ -10,7 +10,7 @@ There are three orbit worlds: **Earth Orbit**, **Moon Orbit** and **Mars Orbit**
 ## What an orbit world is like
 
 - It is a **completely empty void**: no terrain, no structures, no mobs. There is no ground to stand on, so you bring your own.
-- Its only biome is **Space**, and it is **airless**. You need a [spacesuit](Spacesuit-and-Oxygen-Backtank.md) or a [pressurised room](Oxygen-Sealer.md).
+- Its only biome is **Space**, and it is **airless**. You need a [spacesuit](Spacesuit-and-Oxygen-Backtank) or a [pressurised room](Oxygen-Sealer).
 - **Gravity is zero.** If you are in the air, holding **jump** accelerates you up and **sneaking** accelerates you down. Items, boats and falling blocks do not fall.
 - Beds work here.
 
@@ -22,8 +22,8 @@ When a rocket arrives in an orbit it stops at Y 64, above the X/Z you chose in t
 
 1. Fly a rocket to the orbit and **Disassemble** it. The blocks are placed in a floating cluster.
 2. Build outwards from those blocks. Blocks can float in the void, so you can attach new ones to any existing face.
-3. Seal the hull with full solid blocks, put an [Oxygen Sealer](Oxygen-Sealer.md) inside and feed it **Liquid Oxygen** (bring it by rocket, or make it with an [electrolyzer](Machines.md#mechanical-electrolyzer) running on water you brought). Now you can walk around without a suit.
-4. Use it as a fuelling and cargo hub: [schedule conditions](Launching-and-Flight.md#wait-conditions) like *Idle Inventory* and *Fluid Threshold* let a rocket wait for cargo.
+3. Seal the hull with full solid blocks, put an [Oxygen Sealer](Oxygen-Sealer) inside and feed it **Liquid Oxygen** (bring it by rocket, or make it with an [electrolyzer](Machines#mechanical-electrolyzer) running on water you brought). Now you can walk around without a suit.
+4. Use it as a fuelling and cargo hub: [schedule conditions](Launching-and-Flight#wait-conditions) like *Idle Inventory* and *Fluid Threshold* let a rocket wait for cargo.
 
 > [!TIP]
 > Station-keeping is free: nothing in an orbit world moves on its own. Once a block is placed, it stays.
