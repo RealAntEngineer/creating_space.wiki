@@ -2,9 +2,6 @@
 
 **Creating Space** is an add-on for [Create](https://create.fandom.com/wiki/Create_Wiki) that lets you design your own rocket engines, build rockets as Create contraptions, and fly them to other worlds. The goal is a science-flavoured space-race: real rocket-equation maths under the hood, but everything is automatable and playable with Create-style machines.
 
-> [!NOTE]
-> This wiki documents **Creating Space 1.7.23 for Minecraft 1.21.1 (NeoForge)**. Every number and rule in it was read from the mod's source code and data files rather than guessed. See [the folder README](README) for how it was verified and what to do if something looks out of date.
-
 ## What you can do in the mod
 
 | Activity | Short version | Read |
