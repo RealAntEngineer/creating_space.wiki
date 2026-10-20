@@ -23,14 +23,14 @@ On a **dedicated server** every player must have the mod too, because Creating S
 
 ## Where the mod keeps its settings
 
-The mod registers three config files: client, common and server. See [Configuration](Configuration.md) for every option and its default.
+The mod registers three config files: client, common and server. See [Configuration](Configuration) for every option and its default.
 
 ## Worlds and dimensions
 
-You do **not** need a special world type. The mod's dimensions (Earth Orbit, The Moon, Moon Orbit, Mars, Mars Orbit and Venus) are defined by the mod's own data, so they exist in every world. You reach them by rocket. See [Planets and Travel](Planets-and-Travel.md).
+You do **not** need a special world type. The mod's dimensions (Earth Orbit, The Moon, Moon Orbit, Mars, Mars Orbit and Venus) are defined by the mod's own data, so they exist in every world. You reach them by rocket. See [Planets and Travel](Planets-and-Travel).
 
 ## Getting help
 
-- Check [Troubleshooting and FAQ](Troubleshooting-and-FAQ.md).
+- Check [Troubleshooting and FAQ](Troubleshooting-and-FAQ).
 - Ask in the community [Discord](https://discord.gg/Dn9DhTqarH).
 - Report bugs on the [issue tracker](https://github.com/RealAntEngineer/creating_space/issues).
