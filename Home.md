@@ -17,48 +17,6 @@
 2. Follow the step-by-step [Getting Started](Getting-Started) guide.
 3. Keep the [Troubleshooting and FAQ](Troubleshooting-and-FAQ) page handy for when a rocket refuses to launch.
 
-## All pages
-
-**Playing the mod**
-
-- [Getting Started](Getting-Started): from first nickel ore to first orbit
-- [Requirements and Installation](Requirements-and-Installation)
-- [Resources and Materials](Resources-and-Materials): ores, alloys, sheets
-- [Fluids and Propellants](Fluids-and-Propellants)
-- [Machines](Machines): air liquefier, electrolyzer, catalyst carrier and more
-
-**Rockets**
-
-- [Rocket Engines](Rocket-Engines): using the Rocket Engineer Table
-- [Engine Design Reference](Engine-Design-Reference): every design, material and formula
-- [Engine Crafting](Engine-Crafting): turning a blueprint into an engine
-- [Blueprints and Designs](Blueprints-and-Designs): how to unlock new designs
-- [Building a Rocket](Building-a-Rocket)
-- [Launching and Flight](Launching-and-Flight): destinations, schedules, conditions
-- [Rocket Science Reference](Rocket-Science-Reference): mass, Δv, thrust, speed, with a worked example
-
-**Worlds**
-
-- [Planets and Travel](Planets-and-Travel): the Δv map and gravity
-- [The Moon](The-Moon), [Mars](Mars), [Venus](Venus), [Orbits and Space Stations](Orbits-and-Space-Stations)
-- [Structures and Loot](Structures-and-Loot)
-
-**Survival**
-
-- [Life Support](Life-Support): the rules of vacuum
-- [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank)
-- [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer)
-
-**Reference**
-
-- [Items and Blocks](Items-and-Blocks)
-- [Configuration](Configuration)
-- [Commands](Commands)
-- [Datapack and Modpack Guide](Datapack-and-Modpack-Guide)
-- [Glossary](Glossary)
-- [Known Issues and Unfinished Features](Known-Issues-and-Unfinished-Features)
-- [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
-
 ## Links
 
 - Source code: <https://github.com/RealAntEngineer/creating_space>
