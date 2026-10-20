@@ -1,6 +1,6 @@
-This page covers every functional block the mod adds, except rocket engines (see [Rocket Engines](Rocket-Engines.md)) and oxygen-related gear (see [Life Support](Life-Support.md)).
+This page covers every functional block the mod adds, except rocket engines (see [Rocket Engines](Rocket-Engines)) and oxygen-related gear (see [Life Support](Life-Support)).
 
-Stress numbers below are the mod's defaults and follow Create's convention: the listed value is the **impact per RPM**, so a machine with impact 128 turning at 64 RPM loads the network with 128 × 64 = 8 192 SU. You can change them in the [server config](Configuration.md#stress-values).
+Stress numbers below are the mod's defaults and follow Create's convention: the listed value is the **impact per RPM**, so a machine with impact 128 turning at 64 RPM loads the network with 128 × 64 = 8 192 SU. You can change them in the [server config](Configuration#stress-values).
 
 Contents: [Air Liquefier](#air-liquefier) · [Mechanical Electrolyzer](#mechanical-electrolyzer) · [Catalyst Carrier](#catalyst-carrier) · [Oxygen Sealer](#oxygen-sealer) · [Cryogenic Tank](#cryogenic-tank) · [Flow Meter](#flow-meter) · [Rocket Engineer Table](#rocket-engineer-table) · [Rocket Controls](#rocket-controls) · [Flight Recorder](#flight-recorder) · [Clamps](#clamps) · [Rocket Casing](#rocket-casing)
 
@@ -100,7 +100,7 @@ Both take the same 200-tick base time as the other basin machines.
 > [!NOTE]
 > The methane recipe lists no catalyst, and a recipe without a catalyst only matches an *empty* carrier. If your methane line stalls, check that you did not leave a catalyst in the carrier.
 
-**Nickel Sulfate Catalyst** is crafted by stacking one Nickel Sulfate Shard above one iron plate (`" S " / " I "` in the middle column). Shards come from Mars geodes, see [Resources and Materials](Resources-and-Materials.md#nickel-sulfate-geodes-mars).
+**Nickel Sulfate Catalyst** is crafted by stacking one Nickel Sulfate Shard above one iron plate (`" S " / " I "` in the middle column). Shards come from Mars geodes, see [Resources and Materials](Resources-and-Materials#nickel-sulfate-geodes-mars).
 
 > [!WARNING]
 > The old **Chemical Synthesizer** block no longer exists in 1.21.1. Its tooltip text is still in the language file marked "DEPRECATED"; the Catalyst Carrier replaces it.
@@ -109,7 +109,7 @@ Both take the same 200-tick base time as the other basin machines.
 
 ## Oxygen Sealer
 
-Pressurises a sealed room with oxygen. It has its own page: [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer.md).
+Pressurises a sealed room with oxygen. It has its own page: [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer).
 
 ---
 
@@ -122,7 +122,7 @@ Pressurises a sealed room with oxygen. It has its own page: [Oxygen Sealer and P
 - Accepts any fluid with a temperature under 200 K (every mod fluid; not water or lava).
 - Keeps its contents when broken, and the carried item shows the fluid. In item form it exposes a standard fluid-handler, so it can be filled and emptied by item-fluid tools.
 - Pipes and pumps connect to it from any side.
-- It is **not** counted as propellant storage when a rocket is assembled. See [Building a Rocket](Building-a-Rocket.md#fuel-tanks).
+- It is **not** counted as propellant storage when a rocket is assembled. See [Building a Rocket](Building-a-Rocket#fuel-tanks).
 
 ---
 
@@ -138,7 +138,7 @@ Place it **inline** in a pipe run, with the dial facing you and the pipe running
 
 ## Rocket Engineer Table
 
-*Where you design engines.* Full guide: [Rocket Engines](Rocket-Engines.md).
+*Where you design engines.* Full guide: [Rocket Engines](Rocket-Engines).
 
 **Crafting:** two rows of 3 wooden slabs on top of a smooth stone (`WWW / WWW / .S.`).
 
@@ -146,7 +146,7 @@ Place it **inline** in a pipe run, with the dial facing you and the pipe running
 
 ## Rocket Controls
 
-*The brain of every rocket.* Full guide: [Building a Rocket](Building-a-Rocket.md).
+*The brain of every rocket.* Full guide: [Building a Rocket](Building-a-Rocket).
 
 **Crafting:**
 
@@ -166,9 +166,9 @@ Crafting a Rocket Controls on its own in the crafting grid gives you a fresh one
 
 **Crafting:** two Create brass casings above and below, a Create shaft on each side, and a dried kelp block in the middle (`.B. / AKA / .B.`).
 
-Right-click it on an assembled rocket to read the result of the last launch attempt, or **sneak + right-click** for a live readout of the rocket's mass, Isp, propellant mass and computed Δv. The last-flight information is stored in the block, so after the rocket is disassembled you read it with Engineer's Goggles. What the messages mean is covered in [Troubleshooting and FAQ](Troubleshooting-and-FAQ.md#reading-the-flight-recorder).
+Right-click it on an assembled rocket to read the result of the last launch attempt, or **sneak + right-click** for a live readout of the rocket's mass, Isp, propellant mass and computed Δv. The last-flight information is stored in the block, so after the rocket is disassembled you read it with Engineer's Goggles. What the messages mean is covered in [Troubleshooting and FAQ](Troubleshooting-and-FAQ#reading-the-flight-recorder).
 
-You can choose whether propellant amounts are shown by volume or by mass in the [common config](Configuration.md#common-config).
+You can choose whether propellant amounts are shown by volume or by mass in the [common config](Configuration#common-config).
 
 ---
 
