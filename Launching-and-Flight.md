@@ -1,4 +1,4 @@
-You have an assembled rocket (see [Building a Rocket](Building-a-Rocket.md)). This page explains how to tell it where to go, what happens during the flight, and how to land.
+You have an assembled rocket (see [Building a Rocket](Building-a-Rocket)). This page explains how to tell it where to go, what happens during the flight, and how to land.
 
 ## The flight screen
 
@@ -25,7 +25,7 @@ Click the "+" card to add an entry. In the editor you choose an **instruction ty
 - **X and Z entry coordinates** (optional). Where in the destination world the rocket should arrive. Leave them blank to arrive above the same X/Z the rocket left from.
 - A **ΔV needed** box showing the cost of that trip, in m/s. Its border is **green** when your rocket's current Δv covers it and **red** when it does not.
 
-Pick a destination that is not the world you are in. The costs between all worlds are in [Planets and Travel](Planets-and-Travel.md).
+Pick a destination that is not the world you are in. The costs between all worlds are in [Planets and Travel](Planets-and-Travel).
 
 ### Wait conditions
 
@@ -46,12 +46,12 @@ Conditions in the same row run one after the other (all must be met, in order). 
 
 ## What happens during a flight
 
-1. **Check.** When the schedule starts a leg, the rocket works out the route and the Δv that route needs (the sum of the legs along the cheapest path; see [Planets and Travel](Planets-and-Travel.md)). It checks that:
+1. **Check.** When the schedule starts a leg, the rocket works out the route and the Δv that route needs (the sum of the legs along the cheapest path; see [Planets and Travel](Planets-and-Travel)). It checks that:
    - thrust is at least the weight of the fully loaded rocket,
    - there is enough propellant in the right proportions for that Δv,
    - the rocket is below Y 300.
 
-   If any check fails, the rocket does not move. Use the [Flight Recorder](Machines.md#flight-recorder) to see which one; see [Troubleshooting and FAQ](Troubleshooting-and-FAQ.md).
+   If any check fails, the rocket does not move. Use the [Flight Recorder](Machines#flight-recorder) to see which one; see [Troubleshooting and FAQ](Troubleshooting-and-FAQ).
 2. **Burn.** The engines fire (you hear "Rocket Roar" and see the plumes) and the rocket climbs straight up. It burns **only as much propellant as the trip needs**, spread evenly over the climb, not everything in the tanks. A multi-world trip is still **one burn**: the whole route's Δv is spent on this first climb, so you need enough propellant for the entire route at launch (there is no refuelling halfway unless the route is split into separate entries).
 3. **Switch world.** When the rocket's Controls pass **Y 300**, the rocket, everyone aboard, and anyone standing on it are moved to the destination world at that world's arrival height (see below).
 4. **Arrival.**
@@ -72,13 +72,13 @@ The climb speed depends on how much your thrust exceeds your weight, not on how 
 | 10 m/s² | about 0.64 blocks/tick (12.8 blocks/s) |
 | 26.4 m/s² or more | 1 block/tick (20 blocks/s), the maximum |
 
-So a rocket that only just beats its own weight still climbs at a steady pace; it is not slow-then-fast. The exact formulas are on [Rocket Science Reference](Rocket-Science-Reference.md#climb-speed).
+So a rocket that only just beats its own weight still climbs at a steady pace; it is not slow-then-fast. The exact formulas are on [Rocket Science Reference](Rocket-Science-Reference#climb-speed).
 
 The descent speed uses the same formula with gravity as the deceleration, so landing speeds are about 12.7 blocks/s on the Earth, 7.8 on the Moon, 9.2 on Mars and 12.2 on Venus.
 
 ## Disassembling
 
-Press **Disassemble** in the flight screen to turn the rocket back into blocks at its current position. You usually do this after landing. In an **orbit** world there is no ground, so the blocks stay in mid-air: this is how you build a **space station** (see [Orbits and Space Stations](Orbits-and-Space-Stations.md)).
+Press **Disassemble** in the flight screen to turn the rocket back into blocks at its current position. You usually do this after landing. In an **orbit** world there is no ground, so the blocks stay in mid-air: this is how you build a **space station** (see [Orbits and Space Stations](Orbits-and-Space-Stations)).
 
 ## Passengers
 
@@ -89,7 +89,7 @@ Press **Disassemble** in the flight screen to turn the rocket back into blocks a
 
 ## Example: a one-way trip to Earth orbit
 
-1. Build and assemble a rocket as on [Building a Rocket](Building-a-Rocket.md).
+1. Build and assemble a rocket as on [Building a Rocket](Building-a-Rocket).
 2. Right-click the Rocket Controls and add one entry: **Earth Orbit**. The ΔV box should read 1 500 and be green.
 3. Un-pause (click the pause button), then close the screen.
 4. The rocket lifts off, switches to the Earth Orbit world at Y 64, and stops.
