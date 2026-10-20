@@ -1,4 +1,4 @@
-Creating Space does not give you a fixed list of engines. You **design** each one at the **Rocket Engineer Table**, the table produces an **Engine Blueprint**, and you then manufacture the engine with Create's sequenced assembly. This page explains the design step. The recipes are on [Engine Crafting](Engine-Crafting.md), and all formulas, ranges and data are on [Engine Design Reference](Engine-Design-Reference.md).
+Creating Space does not give you a fixed list of engines. You **design** each one at the **Rocket Engineer Table**, the table produces an **Engine Blueprint**, and you then manufacture the engine with Create's sequenced assembly. This page explains the design step. The recipes are on [Engine Crafting](Engine-Crafting), and all formulas, ranges and data are on [Engine Design Reference](Engine-Design-Reference).
 
 ## The big picture
 
@@ -31,11 +31,11 @@ Right-click the table to open its screen. The table remembers its settings.
 
 **Selectors**
 
-- **Power pack** (top left) and **Exhaust pack** (top right): scroll with the mouse wheel over the box. Only designs you have *unlocked* appear. New players start with the **Open Cycle** power pack and the **Bell Nozzle**; see [Blueprints and Designs](Blueprints-and-Designs.md) for how to unlock more.
+- **Power pack** (top left) and **Exhaust pack** (top right): scroll with the mouse wheel over the box. Only designs you have *unlocked* appear. New players start with the **Open Cycle** power pack and the **Bell Nozzle**; see [Blueprints and Designs](Blueprints-and-Designs) for how to unlock more.
 - **Propellant** (bottom left): scroll to choose. Changing the power pack refreshes this list to the propellants that pack supports (for example the Open Cycle only offers Metha/LOX).
 - **Size**: chamber volume in millibuckets (minimum 1). Hover text: "Heavier but decrease material requirement".
 - **Thrust**: newtons, adjusted in steps of 1 000 (hold Shift for steps of 100 000). Hover text: "More thrust but increase material requirement".
-- **Material**: nine levels, from Andesite (level 0) up to Hastelloy (level 8); the order is listed on [Resources and Materials](Resources-and-Materials.md#the-engine-material-ladder). In the current build the selector may show the raw names `creatingspace.material.andesite`, `creatingspace.material.iron`, and so on, because the language file has no entries for them. Hover text: "The material set the pressure limit at a given temperature".
+- **Material**: nine levels, from Andesite (level 0) up to Hastelloy (level 8); the order is listed on [Resources and Materials](Resources-and-Materials#the-engine-material-ladder). In the current build the selector may show the raw names `creatingspace.material.andesite`, `creatingspace.material.iron`, and so on, because the language file has no entries for them. Hover text: "The material set the pressure limit at a given temperature".
 - **Expansion ratio** slider: the range depends on the nozzle (Bell Nozzle 2–100, Aerospike 2–500).
 
 **Readouts** (right-hand panel)
@@ -45,7 +45,7 @@ Right-click the table to open its screen. The table remembers its settings.
 | `ISP : n s` | Specific impulse of the finished engine, in seconds. Higher is more efficient. |
 | `n / m bar` | **n** = the chamber pressure of your design; **m** = the highest pressure your chosen material can survive at your chamber temperature. You need n ≤ m. |
 | `Mass : x t` | Engine mass in tonnes. This counts towards your rocket's weight. |
-| Tooltip | The combustion temperature (°C) and pressure (bar) appear in a tooltip over the readout area. The mod places this tooltip using fixed screen coordinates, so it may not line up at every window size; the temperature of every design is also listed on [Engine Design Reference](Engine-Design-Reference.md#isp-by-expansion-ratio). |
+| Tooltip | The combustion temperature (°C) and pressure (bar) appear in a tooltip over the readout area. The mod places this tooltip using fixed screen coordinates, so it may not line up at every window size; the temperature of every design is also listed on [Engine Design Reference](Engine-Design-Reference#isp-by-expansion-ratio). |
 
 **The confirm button** (check mark) only does anything when the design is valid, meaning the pressure is within the material's limit. It places an **Engine Blueprint** in the output slot on the right. Take it out, then you can design the next engine. If the slot still holds a blueprint, new ones cannot be made.
 
@@ -76,16 +76,16 @@ Computed with the mod's formulas (the game rounds down, and tiny floating-point 
 | 1 000 mB | 30 bar | Brass (3) | 3.0 t |
 | 5 000 mB | 6 bar | Copper (2) | 15 t |
 
-More examples, including LH₂/LOX, are in [Engine Design Reference](Engine-Design-Reference.md#worked-examples).
+More examples, including LH₂/LOX, are in [Engine Design Reference](Engine-Design-Reference#worked-examples).
 
 ## The finished engine
 
-The **Rocket Engine** item remembers its design. Its tooltip lists ISP, mass and thrust, and the **ratio of fluids it consumes** (shown by volume or by mass; this is a [common-config](Configuration.md#common-config) option).
+The **Rocket Engine** item remembers its design. Its tooltip lists ISP, mass and thrust, and the **ratio of fluids it consumes** (shown by volume or by mass; this is a [common-config](Configuration#common-config) option).
 
 **Placing an engine.** An engine is two blocks tall: the engine on top and a non-solid "engine structure" block directly below it for the nozzle. Both spaces must be empty when you place it. When the rocket launches, the exhaust plume renders from the nozzle.
 
-An engine can only be used on a rocket. Its thrust and mass are read when the rocket is assembled; see [Building a Rocket](Building-a-Rocket.md).
+An engine can only be used on a rocket. Its thrust and mass are read when the rocket is assembled; see [Building a Rocket](Building-a-Rocket).
 
 ### Legacy fixed engines
 
-The mod also contains a **Small Rocket Engine** and a **Big Rocket Engine** with fixed stats (Metha/LOX, efficiency 0.79). Their thrust comes from the [server config](Configuration.md#server-config) (default 98 100 N and 4 905 000 N). They have no crafting recipe in the mod's data, so normal progression uses the designed Rocket Engine.
+The mod also contains a **Small Rocket Engine** and a **Big Rocket Engine** with fixed stats (Metha/LOX, efficiency 0.79). Their thrust comes from the [server config](Configuration#server-config) (default 98 100 N and 4 905 000 N). They have no crafting recipe in the mod's data, so normal progression uses the designed Rocket Engine.
