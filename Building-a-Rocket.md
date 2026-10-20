@@ -1,5 +1,3 @@
-# Building a Rocket
-
 A Creating Space rocket is a **Create contraption**. You build it out of ordinary blocks, press one button, and the whole structure turns into a flying rocket entity. This page covers what a rocket needs and how to assemble it. Flying it is covered in [Launching and Flight](Launching-and-Flight).
 
 ## The minimum rocket
