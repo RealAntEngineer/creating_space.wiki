@@ -6,10 +6,10 @@ A place is airless when its **biome** is in the mod's `no_oxygen` biome tag. By 
 
 | World | Airless biomes |
 |---|---|
-| [The Moon](The-Moon.md) | Moon Plains, Moon Cave |
-| [Mars](Mars.md) | Mars Plains, Mars Cave |
-| [Venus](Venus.md) | Venus, Venus Hellground |
-| [Orbits](Orbits-and-Space-Stations.md) (Earth, Moon, Mars) | Space |
+| [The Moon](The-Moon) | Moon Plains, Moon Cave |
+| [Mars](Mars) | Mars Plains, Mars Cave |
+| [Venus](Venus) | Venus, Venus Hellground |
+| [Orbits](Orbits-and-Space-Stations) (Earth, Moon, Mars) | Space |
 
 Everywhere else (the Overworld, the Nether, the End, and other mods' biomes) is treated as breathable.
 
@@ -26,7 +26,7 @@ Once per second, every living thing standing in an airless place is checked.
 | Anything else | You take **2 damage** (one heart) that **ignores armour** and does not knock you back. The death message is "*player* didn't find oxygen in space". |
 | Anything else, **on Venus** | An additional **0.5 damage** per second ("overheating"). This extra damage is not applied if you are in a working suit. |
 
-A "full spacesuit" means: a chest piece from the *oxygen sources* tag (the Copper or Netherite Oxygen Backtank) **with oxygen left**, **and** a helmet, leggings and boots from the *spacesuit* tag. Basic and Advanced pieces may be mixed freely. See [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank.md).
+A "full spacesuit" means: a chest piece from the *oxygen sources* tag (the Copper or Netherite Oxygen Backtank) **with oxygen left**, **and** a helmet, leggings and boots from the *spacesuit* tag. Basic and Advanced pieces may be mixed freely. See [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank).
 
 ### Who is affected?
 
@@ -37,7 +37,7 @@ A "full spacesuit" means: a chest piece from the *oxygen sources* tag (the Coppe
 ## Three ways to breathe
 
 1. **A spacesuit.** Mobile, but your backtank has a limited amount of oxygen (15 minutes by default; see below). Refill it from a liquid-oxygen line.
-2. **A pressurised room.** An [Oxygen Sealer](Oxygen-Sealer.md) fills a sealed room with oxygen. Anyone in the room breathes freely without a suit, and also isn't hurt by Venus's heat.
+2. **A pressurised room.** An [Oxygen Sealer](Oxygen-Sealer) fills a sealed room with oxygen. Anyone in the room breathes freely without a suit, and also isn't hurt by Venus's heat.
 3. **A world with air.** The Overworld, the Nether and the End.
 
 ## Oxygen numbers at a glance
@@ -53,7 +53,7 @@ A "full spacesuit" means: a chest piece from the *oxygen sources* tag (the Coppe
 | Room breathable when | closed, and at least 10 units of oxygen per block of volume |
 | Room: biggest size per sealer | 1 000 blocks |
 
-The room numbers can be changed in the [server config](Configuration.md#server-config).
+The room numbers can be changed in the [server config](Configuration#server-config).
 
 ## Create's own backtanks
 
@@ -62,5 +62,5 @@ Create's regular air backtank (when placed as a block, it refills from rotation)
 ## Tips
 
 - **Pack a spare tank.** Every backtank tracks its own oxygen, and the gauge on your HUD shows the one you are wearing.
-- **Don't build wooden farms outside a room on Venus**: see [Venus](Venus.md#fire).
+- **Don't build wooden farms outside a room on Venus**: see [Venus](Venus#fire).
 - If you are about to run out, the game shows a warning in the middle of the screen at **10 %** and again when the backtank is **empty**.
