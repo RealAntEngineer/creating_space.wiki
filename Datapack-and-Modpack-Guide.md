@@ -1,5 +1,3 @@
-# Datapack and Modpack Guide
-
 Most of Creating Space's content is **data-driven**, so modpack makers and datapack authors can add planets, propellants and engine designs, and change rules, without writing code. This page documents the formats, as read from the mod's codecs.
 
 > [!NOTE]
