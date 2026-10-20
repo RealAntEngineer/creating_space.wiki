@@ -23,13 +23,13 @@ Venus adds a second hazard on top of having no air:
 
 - Without a full spacesuit **and** an oxygen backtank that still has oxygen, you take **2 damage per second from suffocation plus 0.5 damage per second from overheating**.
 - Wearing the full suit with a charged backtank protects you from both. It uses 1 unit of oxygen per second, exactly as elsewhere.
-- Other creatures (everything except players and skeletons) take both kinds of damage in **any** airless place, Venus or not, unless they are inside a pressurised room; see [Life Support](Life-Support.md#who-is-affected).
+- Other creatures (everything except players and skeletons) take both kinds of damage in **any** airless place, Venus or not, unless they are inside a pressurised room; see [Life Support](Life-Support#who-is-affected).
 
 ## Fire
 
 On Venus, placing a flammable block (wood, planks, leaves, wool, and so on) while you are **not** standing in a pressurised room sets fire to the space above it, or next to it if the space above is taken. Placing a **sapling** turns it into fire instead. Placing grass, dirt, podzol, mycelium, rooted dirt or coarse dirt turns the block you placed into **soul sand**.
 
-Inside a sealed, pressurised room these rules do not apply, so build farms and gardens indoors. See [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer.md).
+Inside a sealed, pressurised room these rules do not apply, so build farms and gardens indoors. See [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer).
 
 ## Resources
 
