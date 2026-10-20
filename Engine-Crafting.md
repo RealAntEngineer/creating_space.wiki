@@ -1,6 +1,6 @@
 # Engine Crafting
 
-You have a valid design and an **Engine Blueprint** from the [Rocket Engineer Table](Rocket-Engines.md). This page shows how to turn it into a **Rocket Engine**.
+You have a valid design and an **Engine Blueprint** from the [Rocket Engineer Table](Rocket-Engines). This page shows how to turn it into a **Rocket Engine**.
 
 The blueprint is the *starting item of every assembly recipe*. It carries your design (material, nozzle, power pack) inside it, and each recipe only accepts a blueprint whose design matches. Every intermediate part is therefore built **from a blueprint of the same design**, and the finished parts carry the design forward, so the final engine knows what it is.
 
@@ -55,7 +55,7 @@ Every part is made from **one material** (the level you chose). `M` below stands
 | **Blisk** | Crafting table: `N P N / P I P / N P N` with N = nugget, P = sheet, I = ingot of `M`. (Andesite: Andesite Alloy in the corners, iron nuggets on the edges, a Create Shaft in the middle.) |
 | **Injector** | Sequenced assembly starting from a Create **Sturdy Sheet**; deploy one sheet of `M`, then one nugget of `M`. (Andesite: deploy Andesite Alloy then an iron nugget.) |
 
-Where `M` is iron, copper or brass the sheets and nuggets are Create's own (`create:iron_sheet`, `create:copper_nugget`, `create:brass_sheet`, and so on, plus vanilla iron nuggets). For the nickel alloys and Hastelloy they are the mod's own sheets and nuggets; see [Resources and Materials](Resources-and-Materials.md).
+Where `M` is iron, copper or brass the sheets and nuggets are Create's own (`create:iron_sheet`, `create:copper_nugget`, `create:brass_sheet`, and so on, plus vanilla iron nuggets). For the nickel alloys and Hastelloy they are the mod's own sheets and nuggets; see [Resources and Materials](Resources-and-Materials).
 
 ## How much does one engine cost?
 
@@ -90,7 +90,7 @@ Blueprints are only produced by the Engineer Table, so copy them. This is a sequ
 4. Assemble with a blueprint each: a Turbine (shaft, blisk, shaft, blisk), an Injector Grid (injector, wall, injector, ×2), a Power Pack (turbine, grid), a Combustion Chamber (wall, rib, wall, rib), a Bell Nozzle (rib, wall, wall, wall, rib), an Exhaust Pack (chamber, nozzle).
 5. With the last blueprint: deploy the Power Pack and the Exhaust Pack to get the **Rocket Engine**. Its tooltip should show ISP 289 s, mass 3 020 kg and thrust 100 000 N.
 
-That engine can lift about 10 tonnes in Earth gravity; see [Rocket Science Reference](Rocket-Science-Reference.md) for what that means for the rest of your rocket.
+That engine can lift about 10 tonnes in Earth gravity; see [Rocket Science Reference](Rocket-Science-Reference) for what that means for the rest of your rocket.
 
 ## Recycling
 
