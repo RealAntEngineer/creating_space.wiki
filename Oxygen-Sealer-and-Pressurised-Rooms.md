@@ -46,7 +46,7 @@ A room is **Sealed** only if the flood-fill finishes by running out of space, an
 
 ### Seeing the room
 
-Turn on the client option `oxygenRoomDebugMode` (see [Configuration](Configuration.md#client-config)) to draw the shape the mod has found. It is a great way to find a leak: the room's outline will include the gap.
+Turn on the client option `oxygenRoomDebugMode` (see [Configuration](Configuration#client-config)) to draw the shape the mod has found. It is a great way to find a leak: the room's outline will include the gap.
 
 ## How the oxygen works
 
@@ -79,6 +79,6 @@ Once the room is filled, you can stop the sealer. The oxygen stays in the room, 
 
 **Can mobs breathe in the room?** Yes. Everything alive inside uses oxygen and is protected.
 
-**Does gravity change in a room?** No. A room in orbit is still weightless. See [Planets and Travel](Planets-and-Travel.md#gravity).
+**Does gravity change in a room?** No. A room in orbit is still weightless. See [Planets and Travel](Planets-and-Travel#gravity).
 
-**What about Venus' fire rules?** They do not apply to a player standing in a working pressurised room; see [Venus](Venus.md#fire).
+**What about Venus' fire rules?** They do not apply to a player standing in a working pressurised room; see [Venus](Venus#fire).
