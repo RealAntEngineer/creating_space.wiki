@@ -1,14 +1,14 @@
-This page explains what the game computes when your rocket launches, so you can plan a design on paper. For the buttons and procedure, see [Launching and Flight](Launching-and-Flight.md).
+This page explains what the game computes when your rocket launches, so you can plan a design on paper. For the buttons and procedure, see [Launching and Flight](Launching-and-Flight).
 
 ## The quantities
 
 | Quantity | Symbol | Unit | Where it comes from |
 |---|---|---|---|
 | Thrust | F | N | Sum of every engine's thrust |
-| Dry mass | m_dry | kg | All blocks (1 000 kg each unless listed; see [Building a Rocket](Building-a-Rocket.md#mass-what-your-rocket-weighs)), plus engine masses, plus non-propellant fluids in the tanks |
+| Dry mass | m_dry | kg | All blocks (1 000 kg each unless listed; see [Building a Rocket](Building-a-Rocket#mass-what-your-rocket-weighs)), plus engine masses, plus non-propellant fluids in the tanks |
 | Propellant mass | m_prop | kg | Fluid in the tanks that the engines burn, at its density |
 | Wet mass | m₀ | kg | m_dry + m_prop |
-| Gravity | g | m/s² | The world you launch from; see [Planets and Travel](Planets-and-Travel.md#gravity) |
+| Gravity | g | m/s² | The world you launch from; see [Planets and Travel](Planets-and-Travel#gravity) |
 | Specific impulse | ISP | s | Per engine; shown on the table and the engine tooltip |
 | Exhaust velocity | v_e | m/s | See below |
 | Δv | Δv | m/s | What the rocket can do, and what each trip costs |
@@ -39,7 +39,7 @@ The Δv a rocket has is Tsiolkovsky's equation:
 
 `Δv = v_e × ln(m₀ ÷ m_burnout)`
 
-where `m_burnout` is the mass left when the usable propellant is gone. The trip you want has a fixed cost (see the [Δv map](Planets-and-Travel.md#delta-v-map)); the rocket can go if its Δv is at least that cost. The flight screen shows both numbers (green or red).
+where `m_burnout` is the mass left when the usable propellant is gone. The trip you want has a fixed cost (see the [Δv map](Planets-and-Travel#delta-v-map)); the rocket can go if its Δv is at least that cost. The flight screen shows both numbers (green or red).
 
 To find how much propellant a trip burns, the game solves the same equation backwards:
 
@@ -49,7 +49,7 @@ and the amount burnt is `m_prop − m_prop_left`. If `m_prop_left` is negative, 
 
 ## Mixture ratio
 
-Each engine burns its propellants in a fixed *mass* ratio (Metha/LOX 2 : 1, LH2/LOX 6 : 1; see [Fluids and Propellants](Fluids-and-Propellants.md#propellant-types)). The game works out what share of the total burn each propellant makes up (across all your engines) and compares it with what is loaded:
+Each engine burns its propellants in a fixed *mass* ratio (Metha/LOX 2 : 1, LH2/LOX 6 : 1; see [Fluids and Propellants](Fluids-and-Propellants#propellant-types)). The game works out what share of the total burn each propellant makes up (across all your engines) and compares it with what is loaded:
 
 - The **limiting propellant** (the one you have the least of relative to its share) decides how much of the burn is possible.
 - Any propellant beyond what the limiting one allows is **dead weight at burnout**, so it reduces your Δv rather than adding to it.
@@ -81,7 +81,7 @@ When the rocket arrives on a planet it falls with `a = −g` of the *arrival* wo
 
 ## Worked example
 
-A small first rocket using the engine from [Engine Crafting](Engine-Crafting.md): Brass, Open Cycle, Bell Nozzle, 100 kN, ISP 289 s, mass 3 020 kg.
+A small first rocket using the engine from [Engine Crafting](Engine-Crafting): Brass, Open Cycle, Bell Nozzle, 100 kN, ISP 289 s, mass 3 020 kg.
 
 **Parts (dry mass):**
 
