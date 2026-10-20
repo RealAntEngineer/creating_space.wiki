@@ -1,5 +1,3 @@
-# Blueprints and Designs
-
 Two different things are called "blueprint" in Creating Space. Do not mix them up:
 
 | Item | What it is | Where it comes from |
