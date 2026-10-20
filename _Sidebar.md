@@ -1,41 +1,41 @@
-**[Creating Space Wiki](Home.md)**
+**[Creating Space Wiki](Home)**
 
 **Start**
-- [Getting Started](Getting-Started.md)
-- [Requirements and Installation](Requirements-and-Installation.md)
-- [Troubleshooting and FAQ](Troubleshooting-and-FAQ.md)
+- [Getting Started](Getting-Started)
+- [Requirements and Installation](Requirements-and-Installation)
+- [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
 
 **Resources**
-- [Resources and Materials](Resources-and-Materials.md)
-- [Fluids and Propellants](Fluids-and-Propellants.md)
-- [Machines](Machines.md)
+- [Resources and Materials](Resources-and-Materials)
+- [Fluids and Propellants](Fluids-and-Propellants)
+- [Machines](Machines)
 
 **Rockets**
-- [Rocket Engines](Rocket-Engines.md)
-- [Engine Design Reference](Engine-Design-Reference.md)
-- [Engine Crafting](Engine-Crafting.md)
-- [Blueprints and Designs](Blueprints-and-Designs.md)
-- [Building a Rocket](Building-a-Rocket.md)
-- [Launching and Flight](Launching-and-Flight.md)
-- [Rocket Science Reference](Rocket-Science-Reference.md)
+- [Rocket Engines](Rocket-Engines)
+- [Engine Design Reference](Engine-Design-Reference)
+- [Engine Crafting](Engine-Crafting)
+- [Blueprints and Designs](Blueprints-and-Designs)
+- [Building a Rocket](Building-a-Rocket)
+- [Launching and Flight](Launching-and-Flight)
+- [Rocket Science Reference](Rocket-Science-Reference)
 
 **Worlds**
-- [Planets and Travel](Planets-and-Travel.md)
-- [The Moon](The-Moon.md)
-- [Mars](Mars.md)
-- [Venus](Venus.md)
-- [Orbits and Space Stations](Orbits-and-Space-Stations.md)
-- [Structures and Loot](Structures-and-Loot.md)
+- [Planets and Travel](Planets-and-Travel)
+- [The Moon](The-Moon)
+- [Mars](Mars)
+- [Venus](Venus)
+- [Orbits and Space Stations](Orbits-and-Space-Stations)
+- [Structures and Loot](Structures-and-Loot)
 
 **Survival**
-- [Life Support](Life-Support.md)
-- [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank.md)
-- [Oxygen Sealer](Oxygen-Sealer.md)
+- [Life Support](Life-Support)
+- [Spacesuit and Oxygen Backtank](Spacesuit-and-Oxygen-Backtank)
+- [Oxygen Sealer](Oxygen-Sealer)
 
 **Reference**
-- [Items and Blocks](Items-and-Blocks.md)
-- [Configuration](Configuration.md)
-- [Commands](Commands.md)
-- [Datapack and Modpack Guide](Datapack-and-Modpack-Guide.md)
-- [Glossary](Glossary.md)
-- [Known Issues](Known-Issues-and-Unfinished-Features.md)
+- [Items and Blocks](Items-and-Blocks)
+- [Configuration](Configuration)
+- [Commands](Commands)
+- [Datapack and Modpack Guide](Datapack-and-Modpack-Guide)
+- [Glossary](Glossary)
+- [Known Issues](Known-Issues-and-Unfinished-Features)
