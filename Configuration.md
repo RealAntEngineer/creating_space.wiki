@@ -16,7 +16,7 @@ All values below are the defaults.
 
 | Key | Default | Meaning |
 |---|---|---|
-| `ISPModifier` | 1.5 (minimum 0.1) | "Reduction coefficient on the consumption." Every engine burns this many times less propellant than its ISP would suggest. 1.0 makes the table's ISP exact. See [Rocket Science Reference](Rocket-Science-Reference.md#2-exhaust-velocity-and-the-isp-modifier). |
+| `ISPModifier` | 1.5 (minimum 0.1) | "Reduction coefficient on the consumption." Every engine burns this many times less propellant than its ISP would suggest. 1.0 makes the table's ISP exact. See [Rocket Science Reference](Rocket-Science-Reference#2-exhaust-velocity-and-the-isp-modifier). |
 | `smallRocketEngineThrust` | 98 100 | Thrust in newtons of the legacy **Small Rocket Engine**. |
 | `bigRocketEngineThrust` | 4 905 000 | Thrust in newtons of the legacy **Big Rocket Engine**. |
 
@@ -32,7 +32,7 @@ These do not affect engines made on the Engineer Table; they carry their own thr
 | `maxBlockPerTick` | 1 000 | How many blocks of a room the scan may cover each tick. High values can cause lag. |
 | `smarterSearch` | false | Experimental. When on, a block change re-scans only around the changed spot instead of discarding and rebuilding the whole room. |
 
-See [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer.md).
+See [Oxygen Sealer and Pressurised Rooms](Oxygen-Sealer).
 
 ### Stress values
 
