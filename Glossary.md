@@ -1,6 +1,6 @@
 # Glossary
 
-**Aerospike**: a nozzle type with a much wider expansion-ratio range (2 to 500) than the bell nozzle (2 to 100). See [Engine Design Reference](Engine-Design-Reference.md#exhaust-packs-nozzles).
+**Aerospike**: a nozzle type with a much wider expansion-ratio range (2 to 500) than the bell nozzle (2 to 100). See [Engine Design Reference](Engine-Design-Reference#exhaust-packs-nozzles).
 
 **Arrival height**: the Y level at which rockets and players appear when they travel to a world.
 
@@ -8,7 +8,7 @@
 
 **Blisk**: "bladed disk": the turbine wheel part of an engine turbine.
 
-**Blueprint (Engine)**: the item that stores one engine design and starts every assembly recipe. See [Blueprints and Designs](Blueprints-and-Designs.md).
+**Blueprint (Engine)**: the item that stores one engine design and starts every assembly recipe. See [Blueprints and Designs](Blueprints-and-Designs).
 
 **Blueprint (Design)**: the paper that teaches you a power pack or exhaust pack.
 
@@ -20,7 +20,7 @@
 
 **Cryogenic**: very cold. All the mod's fluids are cryogenic liquids.
 
-**Δv (delta-v)**: the total change in speed a rocket can deliver, in m/s. Trips between worlds have a Δv cost. See [Rocket Science Reference](Rocket-Science-Reference.md).
+**Δv (delta-v)**: the total change in speed a rocket can deliver, in m/s. Trips between worlds have a Δv cost. See [Rocket Science Reference](Rocket-Science-Reference).
 
 **Dry mass**: the rocket's mass without its propellant.
 
