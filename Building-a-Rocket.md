@@ -1,25 +1,25 @@
 # Building a Rocket
 
-A Creating Space rocket is a **Create contraption**. You build it out of ordinary blocks, press one button, and the whole structure turns into a flying rocket entity. This page covers what a rocket needs and how to assemble it. Flying it is covered in [Launching and Flight](Launching-and-Flight.md).
+A Creating Space rocket is a **Create contraption**. You build it out of ordinary blocks, press one button, and the whole structure turns into a flying rocket entity. This page covers what a rocket needs and how to assemble it. Flying it is covered in [Launching and Flight](Launching-and-Flight).
 
 ## The minimum rocket
 
 | Part | Why you need it |
 |---|---|
 | **Rocket Controls** | The brain. Assembly starts from this block, and you use it to set the destination. A rocket without it cannot be assembled. |
-| **At least one [Rocket Engine](Rocket-Engines.md)** | Provides thrust. Your thrust must beat the rocket's weight. |
+| **At least one [Rocket Engine](Rocket-Engines)** | Provides thrust. Your thrust must beat the rocket's weight. |
 | **Propellant in Create Fluid Tanks** | Engines burn fluids stored in the rocket. See [Fuel tanks](#fuel-tanks). |
 | **A seat** (Create Seat) | Riders sit on it; without one they can fall out. |
 | **Everything glued together** | Blocks join the contraption through Create's normal attachment rules, such as Super Glue; see [How the structure is gathered](#how-the-structure-is-gathered). |
 
-Everything else is up to you: casings for the hull ([Rocket Casing](Machines.md#rocket-casing) is a decorative option), extra seats, cargo (vaults, chests, barrels), Flight Recorders, pipes and so on.
+Everything else is up to you: casings for the hull ([Rocket Casing](Machines#rocket-casing) is a decorative option), extra seats, cargo (vaults, chests, barrels), Flight Recorders, pipes and so on.
 
 ## Step by step
 
 1. **Pick a clear launch site.** The rocket travels straight up. Anything above it in its path will stop it (it counts as a collision). Do not build a roof over it.
-2. **Build the hull** with the Rocket Controls and the engine(s). Place each [Rocket Engine](Rocket-Engines.md#the-finished-engine) with a free 1×2 vertical space for its nozzle.
+2. **Build the hull** with the Rocket Controls and the engine(s). Place each [Rocket Engine](Rocket-Engines#the-finished-engine) with a free 1×2 vertical space for its nozzle.
 3. **Add the fuel tanks** and fill them. You can fill tanks by piping fluids into them as usual before assembly.
-4. **Add seats** for the crew, and a [Flight Recorder](Machines.md#flight-recorder) if you want diagnostics.
+4. **Add seats** for the crew, and a [Flight Recorder](Machines#flight-recorder) if you want diagnostics.
 5. **Connect everything** with Create Super Glue, or other Create attachments.
 6. **Right-click the Rocket Controls.** A small window opens with one button, **Create New Rocket**. Press it.
 7. Next tick, all the blocks connected to the controls disappear and a **rocket entity** takes their place, with a contraption-assembly sound. If something is wrong, nothing happens and an assembly error is stored. Put on **Engineer's Goggles** and look at the Rocket Controls to read it (this is Create's standard assembly-error display).
@@ -45,12 +45,12 @@ Engines draw propellant straight from the rocket's mounted fluid storage. You do
 - **Use Create Fluid Tanks.** These are the only fluid containers Create can carry on a contraption (Create supports its own Fluid Tank and Creative Fluid Tank here). The mod's **Cryogenic Tank** does not register as mounted storage, so it does not count as propellant storage.
 - A Create fluid tank holds one kind of fluid at a time, so you need a tank for each propellant. A Metha/LOX rocket needs a methane tank and an oxygen tank.
 - Each Create fluid tank block holds 8 buckets (8 000 mB) by default, and tanks of several blocks merge into one larger container.
-- The fluids must be the mod's propellant fluids (they are recognised by fluid tag; see [Fluids and Propellants](Fluids-and-Propellants.md)).
+- The fluids must be the mod's propellant fluids (they are recognised by fluid tag; see [Fluids and Propellants](Fluids-and-Propellants)).
 - Any other fluid in the tanks (for example water) is carried as dead weight.
 
 ### How much of each propellant?
 
-Engines burn their propellants in a fixed **mass** ratio. For Metha/LOX the volumes are equal (1 : 1 millibuckets); for LH2/LOX you need about 2.4 times as many millibuckets of hydrogen as oxygen. See [Fluids and Propellants](Fluids-and-Propellants.md#propellant-types). If you load too much of one fluid, the extra is dead weight, and the flight screen's Δv figure already accounts for it.
+Engines burn their propellants in a fixed **mass** ratio. For Metha/LOX the volumes are equal (1 : 1 millibuckets); for LH2/LOX you need about 2.4 times as many millibuckets of hydrogen as oxygen. See [Fluids and Propellants](Fluids-and-Propellants#propellant-types). If you load too much of one fluid, the extra is dead weight, and the flight screen's Δv figure already accounts for it.
 
 ## Mass: what your rocket weighs
 
@@ -61,7 +61,7 @@ The rocket's weight decides whether your engines can lift it. The mod adds up ma
 - A short list of blocks weighs something else (below).
 - Everything in the fluid tanks counts: propellant at its density (for example 1 kg per mB of oxygen), other fluids as dead weight.
 
-The default mass table (it is a datapack file, so it can be changed; see [Datapack and Modpack Guide](Datapack-and-Modpack-Guide.md#block-masses)):
+The default mass table (it is a datapack file, so it can be changed; see [Datapack and Modpack Guide](Datapack-and-Modpack-Guide#block-masses)):
 
 | Block | Mass |
 |---|---|
@@ -96,9 +96,9 @@ The rocket changes dimension when the **Rocket Controls reach Y = 300**, but the
 ## Checklist before pressing "Create New Rocket"
 
 - [ ] Rocket Controls is part of the build, with a clear column of air above the rocket.
-- [ ] Engine thrust is greater than the loaded weight (see [Rocket Science Reference](Rocket-Science-Reference.md)).
+- [ ] Engine thrust is greater than the loaded weight (see [Rocket Science Reference](Rocket-Science-Reference)).
 - [ ] Each propellant is in a Create Fluid Tank, in the right proportion.
-- [ ] The Δv you will have is at least the cost of your trip ([Planets and Travel](Planets-and-Travel.md)).
+- [ ] The Δv you will have is at least the cost of your trip ([Planets and Travel](Planets-and-Travel)).
 - [ ] Seats for everyone who is coming.
 - [ ] Everything glued together.
-- [ ] Spacesuits for the crew, if you are leaving Earth ([Life Support](Life-Support.md)).
+- [ ] Spacesuits for the crew, if you are leaving Earth ([Life Support](Life-Support)).
