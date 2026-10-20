@@ -1,14 +1,14 @@
-Creating Space adds three new ore metals (nickel, aluminium, cobalt) and five alloys. The alloys exist for one reason: they are the tougher metals you need to build high-pressure, high-temperature [rocket engines](Rocket-Engines.md).
+Creating Space adds three new ore metals (nickel, aluminium, cobalt) and five alloys. The alloys exist for one reason: they are the tougher metals you need to build high-pressure, high-temperature [rocket engines](Rocket-Engines).
 
 ## Ores and where to find them
 
 | Ore | Where | How often | Height (Y) | Tool needed |
 |---|---|---|---|---|
 | **Nickel Ore** / **Deepslate Nickel Ore** | Overworld, any biome | 5 veins of up to 9 blocks per chunk | −64 to 120, most common near the middle | Iron pickaxe |
-| **Moon Nickel Ore** | [The Moon](The-Moon.md), plains and cave biomes | 20 veins of up to 9 per chunk | −64 to 120, most common near the middle | Iron pickaxe |
+| **Moon Nickel Ore** | [The Moon](The-Moon), plains and cave biomes | 20 veins of up to 9 per chunk | −64 to 120, most common near the middle | Iron pickaxe |
 | **Moon Aluminum Ore** | The Moon | 10 veins of up to 9 per chunk | −64 to 60, most common near the middle | Iron pickaxe |
 | **Moon Cobalt Ore** | The Moon | 5 veins of up to 9 per chunk | −64 to 60, most common near the middle | **Diamond** pickaxe |
-| **Nickel Sulfate geodes** | [Mars](Mars.md), cave biome | About 1 attempt in 24 chunks | From 6 blocks above the world bottom (Y −58) up to Y 30 | Pickaxe (needs the correct tool to drop) |
+| **Nickel Sulfate geodes** | [Mars](Mars), cave biome | About 1 attempt in 24 chunks | From 6 blocks above the world bottom (Y −58) up to Y 30 | Pickaxe (needs the correct tool to drop) |
 
 Notes:
 
@@ -23,7 +23,7 @@ Mars geodes are built from, outside to inside: Create's **Crimsite**, Create's *
 
 - A *Budding Nickel Sulfate* block slowly grows crystals on random sides (on each random tick there is a 1-in-5 chance it tries, and it can only grow into air or a full water source block). The growth order is Small Bud → Medium Bud → Large Bud → Cluster, just like Minecraft's amethyst.
 - Breaking a **Nickel Sulfate Cluster** drops **Nickel Sulfate Shards** (Fortune increases the number; Silk Touch keeps the cluster).
-- Shards are the key ingredient of the **Nickel Sulfate Catalyst**, see [Machines](Machines.md#catalyst-carrier).
+- Shards are the key ingredient of the **Nickel Sulfate Catalyst**, see [Machines](Machines#catalyst-carrier).
 
 ## Processing metals
 
@@ -66,7 +66,7 @@ Each recipe produces 1 ingot. "Heated" means a lit Blaze Burner under the basin;
 
 ## The engine material ladder
 
-When you design an [engine](Rocket-Engines.md), you choose a material. The mod has nine, ordered from weakest to strongest. A material's level (0–8) is just its position in this list.
+When you design an [engine](Rocket-Engines), you choose a material. The mod has nine, ordered from weakest to strongest. A material's level (0–8) is just its position in this list.
 
 | Level | Material | Max pressure (bar, at 0 °C) | Temperature where it fails (°C) | Where it comes from |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ When you design an [engine](Rocket-Engines.md), you choose a material. The mod h
 | 7 | Inconel | 900 | 4 500 | Alloy |
 | 8 | Hastelloy | 1 200 | 5 500 | Alloy |
 
-How strong a material is *at a given temperature* is explained in [Engine Design Reference](Engine-Design-Reference.md#materials): the allowed pressure falls in a straight line from the "max pressure" at 0 °C down to zero at the failure temperature.
+How strong a material is *at a given temperature* is explained in [Engine Design Reference](Engine-Design-Reference#materials): the allowed pressure falls in a straight line from the "max pressure" at 0 °C down to zero at the failure temperature.
 
 ## Which metals do I need for which engine part?
 
@@ -94,4 +94,4 @@ Every engine part is made from **one** material (the one you picked on the table
 | Blisk | Nuggets + sheets + ingot of the material (crafting table) |
 | Injector | A Create Sturdy Sheet + one sheet and one nugget of the material (sequenced assembly) |
 
-The Andesite tier is the exception: it uses Create Andesite Alloy (and vanilla iron nuggets) in place of the "ingot/nugget/sheet" of the material. Details and exact patterns are on [Engine Crafting](Engine-Crafting.md).
+The Andesite tier is the exception: it uses Create Andesite Alloy (and vanilla iron nuggets) in place of the "ingot/nugget/sheet" of the material. Details and exact patterns are on [Engine Crafting](Engine-Crafting).
