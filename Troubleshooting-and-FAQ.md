@@ -12,10 +12,10 @@ Common causes:
 
 Work down this list:
 
-1. **Is it paused?** A new schedule starts paused. Click the pause button so its indicator goes out, then close the screen. See [Launching and Flight](Launching-and-Flight.md).
+1. **Is it paused?** A new schedule starts paused. Click the pause button so its indicator goes out, then close the screen. See [Launching and Flight](Launching-and-Flight).
 2. **Is there a destination entry?** And is it a *different* world from the one you are in?
 3. **Is the screen's ΔV box green?** Red means the propellant on board is not enough for that trip.
-4. **Is thrust at least the weight?** Use a [Flight Recorder](Machines.md#flight-recorder) or the numbers on [Rocket Science Reference](Rocket-Science-Reference.md). Remember every block weighs a tonne by default, and each engine adds a tonne for its nozzle block.
+4. **Is thrust at least the weight?** Use a [Flight Recorder](Machines#flight-recorder) or the numbers on [Rocket Science Reference](Rocket-Science-Reference). Remember every block weighs a tonne by default, and each engine adds a tonne for its nozzle block.
 5. **Is the rocket below Y 300?** A rocket at or above Y 300 can't take off.
 6. **Is the sky clear?** Any block directly above the rocket stops it (collision).
 
@@ -35,14 +35,14 @@ Right-click the Flight Recorder on the assembled rocket (or look at it through E
 
 **Sneak + right-click** gives a live readout: the empty mass (with the dry-mass and inert-fluid parts), the **mean Isp** (this already includes the ISP modifier, so it reads 1.5× the table's ISP by default), the propellant mass and the computed **Δv**. Compare that Δv with the trip's cost.
 
-You can switch the fluid amounts between volume and mass in the [common config](Configuration.md#common-config).
+You can switch the fluid amounts between volume and mass in the [common config](Configuration#common-config).
 
 ## The rocket stopped in mid-air
 
 It hit something. Possible causes:
 
 - A block above it (a roof, a mountain, another builder's tower).
-- The **world ceiling**. The world is 320 blocks tall and the rocket switches world when the Controls pass Y 300, so if a lot of the rocket extends above the Controls, its top reaches the ceiling first. Keep the part above the Controls short. See [Building a Rocket](Building-a-Rocket.md#getting-the-height-right).
+- The **world ceiling**. The world is 320 blocks tall and the rocket switches world when the Controls pass Y 300, so if a lot of the rocket extends above the Controls, its top reaches the ceiling first. Keep the part above the Controls short. See [Building a Rocket](Building-a-Rocket#getting-the-height-right).
 
 Open the rocket screen and press **Disassemble** to recover your blocks.
 
@@ -52,13 +52,13 @@ The check is once per second, and it is purely about your **gear** and **biome**
 
 - Do you wear **all four pieces** (helmet, backtank in the chest slot, leggings, boots) from the spacesuit set? Missing one means no protection.
 - Does the **backtank still have oxygen**? An empty backtank protects nothing.
-- On Venus, the extra "overheating" damage is also stopped by a working suit. See [Life Support](Life-Support.md).
+- On Venus, the extra "overheating" damage is also stopped by a working suit. See [Life Support](Life-Support).
 
 ## My oxygen room doesn't work
 
 - Look at the sealer with Engineer's Goggles. **Open** means there is a leak or the room is too big.
 - Turn on `oxygenRoomDebugMode` in the client config to see the room's outline; the leak is where the outline pokes through.
-- Remember that **iron bars, fences, leaves, copper grates, campfires and non-full blocks** let air through. See [Oxygen Sealer](Oxygen-Sealer.md#how-the-room-is-worked-out).
+- Remember that **iron bars, fences, leaves, copper grates, campfires and non-full blocks** let air through. See [Oxygen Sealer](Oxygen-Sealer#how-the-room-is-worked-out).
 - Is the sealer **spinning** and does it have **Liquid Oxygen**? It needs both.
 - Is the room within the **1 000-block** limit?
 
@@ -83,13 +83,13 @@ The check is once per second, and it is purely about your **gear** and **biome**
 
 ## FAQ
 
-**How long is a flight?** The rocket climbs at between 6.7 and 20 blocks per second, so most launches from the surface take roughly 10 to 40 seconds. See [Launching and Flight](Launching-and-Flight.md#speed).
+**How long is a flight?** The rocket climbs at between 6.7 and 20 blocks per second, so most launches from the surface take roughly 10 to 40 seconds. See [Launching and Flight](Launching-and-Flight#speed).
 
 **Do I need fuel to land?** No. Descent uses no propellant, but you can't steer and it won't brake. The rocket stops when it touches something.
 
 **Can I refuel a rocket mid-trip?** Break the trip into entries. After each arrival the schedule runs the entry's wait conditions, which can include *Fluid Threshold*, *Item Threshold* and *Idle Inventory*, so you can have the rocket wait while something loads or refuels it.
 
-**Why does everything weigh so much?** Every block is 1 000 kg unless the mass table says otherwise. See [Building a Rocket](Building-a-Rocket.md#mass-what-your-rocket-weighs).
+**Why does everything weigh so much?** Every block is 1 000 kg unless the mass table says otherwise. See [Building a Rocket](Building-a-Rocket#mass-what-your-rocket-weighs).
 
 **Can I move my designs to another world or player?** Designs are stored per player in each world. Give a Design Blueprint to another player to teach them. Operators can use `/creatingspace addAllDesigns`.
 
