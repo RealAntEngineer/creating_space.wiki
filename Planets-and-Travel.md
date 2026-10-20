@@ -3,12 +3,12 @@ Creating Space adds six worlds and gives the Overworld a travel role too. Every 
 | World | In-game name | Kind | Gravity | You arrive at | Orbits around | Page |
 |---|---|---|---|---|---|---|
 | Overworld | The Earth | Surface | 9.81 m/s² | Y 200 | n/a | n/a |
-| Earth Orbit | Earth Orbit | Orbit | 0 | Y 64 | The Earth | [Orbits](Orbits-and-Space-Stations.md) |
-| The Moon | The Moon | Surface | 1.6 m/s² | Y 300 | The Earth | [The Moon](The-Moon.md) |
-| Moon Orbit | Moon Orbit | Orbit | 0 | Y 64 | The Moon | [Orbits](Orbits-and-Space-Stations.md) |
-| Mars | Mars | Surface | 3.71 m/s² | Y 300 | the Sun | [Mars](Mars.md) |
-| Mars Orbit | Mars Orbit | Orbit | 0 | Y 64 | Mars | [Orbits](Orbits-and-Space-Stations.md) |
-| Venus | Venus | Surface | 8.87 m/s² | Y 300 | the Sun | [Venus](Venus.md) |
+| Earth Orbit | Earth Orbit | Orbit | 0 | Y 64 | The Earth | [Orbits](Orbits-and-Space-Stations) |
+| The Moon | The Moon | Surface | 1.6 m/s² | Y 300 | The Earth | [The Moon](The-Moon) |
+| Moon Orbit | Moon Orbit | Orbit | 0 | Y 64 | The Moon | [Orbits](Orbits-and-Space-Stations) |
+| Mars | Mars | Surface | 3.71 m/s² | Y 300 | the Sun | [Mars](Mars) |
+| Mars Orbit | Mars Orbit | Orbit | 0 | Y 64 | Mars | [Orbits](Orbits-and-Space-Stations) |
+| Venus | Venus | Surface | 8.87 m/s² | Y 300 | the Sun | [Venus](Venus) |
 
 The Nether and the End are not part of the travel network.
 
@@ -36,7 +36,7 @@ flowchart LR
   V -->|2000| MO
 ```
 
-When you choose a destination that is not directly connected, the game finds the **cheapest route** and uses the total as the trip's cost. The rocket then flies it as a single burn (see [Launching and Flight](Launching-and-Flight.md)).
+When you choose a destination that is not directly connected, the game finds the **cheapest route** and uses the total as the trip's cost. The rocket then flies it as a single burn (see [Launching and Flight](Launching-and-Flight)).
 
 ### Cost between any two worlds (m/s)
 
@@ -57,7 +57,7 @@ Examples: a rocket going from the Earth's surface to the Moon's surface needs 2 
 > [!TIP]
 > The cheapest "base camp" is an orbit station. Orbits connect cheaply to each other (Earth Orbit ↔ Moon Orbit is only 600 / 200), and you only pay the expensive 1 500 once, to get off the ground.
 
-Costs come from the datapack registry `creatingspace:rocket_accessible_dimension`, so a modpack can change them; see [Datapack and Modpack Guide](Datapack-and-Modpack-Guide.md). Run `/creatingspace dumpGravityList` to see the gravity the server actually uses.
+Costs come from the datapack registry `creatingspace:rocket_accessible_dimension`, so a modpack can change them; see [Datapack and Modpack Guide](Datapack-and-Modpack-Guide). Run `/creatingspace dumpGravityList` to see the gravity the server actually uses.
 
 ## Gravity
 
@@ -71,9 +71,9 @@ Gravity is not just a number on this page: it scales the real physics in each wo
 
 ## Arrival
 
-A rocket arriving in a world is placed at that world's **arrival height** (the Y column in the first table) at the X/Z you chose in the schedule, or the same X/Z it left from. If it is arriving at a surface it then falls until it touches ground. See [Launching and Flight](Launching-and-Flight.md#what-happens-during-a-flight).
+A rocket arriving in a world is placed at that world's **arrival height** (the Y column in the first table) at the X/Z you chose in the schedule, or the same X/Z it left from. If it is arriving at a surface it then falls until it touches ground. See [Launching and Flight](Launching-and-Flight#what-happens-during-a-flight).
 
 ## Odds and ends
 
 - **Beds work** in every mod world. When the sleeping time passes, the change is applied to the Overworld's clock.
-- **Skeletons** are the only creatures that spawn on the Moon, and the only mobs the oxygen rules leave alone; see [Life Support](Life-Support.md#who-is-affected).
+- **Skeletons** are the only creatures that spawn on the Moon, and the only mobs the oxygen rules leave alone; see [Life Support](Life-Support#who-is-affected).
