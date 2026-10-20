@@ -2,7 +2,7 @@
 |---|---|
 | **Gravity** | 1.6 m/s² (about one sixth of Earth's) |
 | **Arrival height** | Y 300 |
-| **Air** | None. You need a [spacesuit](Spacesuit-and-Oxygen-Backtank.md) or a [sealed room](Oxygen-Sealer.md). |
+| **Air** | None. You need a [spacesuit](Spacesuit-and-Oxygen-Backtank) or a [sealed room](Oxygen-Sealer). |
 | **Cost from Earth Orbit** | 900 m/s (via Moon Orbit: 600 + 300) |
 | **Cost from the Earth's surface** | 2 400 m/s |
 | **Cost back to Earth Orbit / the Earth** | 500 / 700 m/s |
@@ -27,11 +27,11 @@ Both biomes are airless. The sky has the Moon's own look.
 | Moon Aluminum Ore | 10 veins per chunk. Iron pickaxe. |
 | Moon Cobalt Ore | 5 veins per chunk. Diamond pickaxe. |
 
-Full details on [Resources and Materials](Resources-and-Materials.md).
+Full details on [Resources and Materials](Resources-and-Materials).
 
 ## Structures
 
-All in Moon Plains: the **Crashed Rocket**, **Crashed Ship** and the rare **Abandoned Outpost**. The Crashed Rocket holds a **Design Blueprint**. See [Structures and Loot](Structures-and-Loot.md).
+All in Moon Plains: the **Crashed Rocket**, **Crashed Ship** and the rare **Abandoned Outpost**. The Crashed Rocket holds a **Design Blueprint**. See [Structures and Loot](Structures-and-Loot).
 
 ## Creatures
 
@@ -39,6 +39,6 @@ All in Moon Plains: the **Crashed Rocket**, **Crashed Ship** and the rare **Aban
 
 ## Surviving
 
-- The airless rules are on [Life Support](Life-Support.md): without a full suit you take 2 health points of damage per second.
+- The airless rules are on [Life Support](Life-Support): without a full suit you take 2 health points of damage per second.
 - Fall damage is scaled down: you fall slowly and a given drop hurts a sixth as much as it would at home.
 - Rockets landing here fall at about 7.8 blocks per second.
