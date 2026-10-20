@@ -61,7 +61,7 @@ Rules:
 |---|---|
 | `propellantRatio` | Map from a **fluid tag id** to a weight. The weights are normalised into a **mass** fraction. The engine looks for fluids in the rocket tagged with each id (for example `creatingspace:liquid_oxygen` is a fluid tag). |
 | `maxIsp` | The ISP, in seconds, of a perfect engine with this propellant. |
-| `Cp` | Specific heat. Higher means a cooler flame (see [Engine Design Reference](Engine-Design-Reference.md#formulas)). |
+| `Cp` | Specific heat. Higher means a cooler flame (see [Engine Design Reference](Engine-Design-Reference#formulas)). |
 | `gamma` | Heat-capacity ratio (about 1.1 to 1.3). |
 | `M` | Mean molar mass of the exhaust, in g/mol. |
 
