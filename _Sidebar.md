@@ -1,4 +1,4 @@
-**[Creating Space Wiki](Home)**
+**[Creating Space Wiki](Creating-Space-Wiki)**
 
 **Start**
 - [Getting Started](Getting-Started)
